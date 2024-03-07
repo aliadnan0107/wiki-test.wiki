@@ -5,19 +5,21 @@ The Get Quote API is designed to fetch the best route against a given request. I
 ### API Details:  
 **Type:** GET  
 **Path:** /quote  
-**Parameters:**  
-`fromChain:1`
-`toChain:1`
-`fromToken:0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48`
-`toToken:0xdAC17F958D2ee523a2206206994597C13D831ec7`
-`fromAddress:0xc7a97DbB138807200dEBE2a7783C97B755F3C14C`
-`toAddress:0xc7a97DbB138807200dEBE2a7783C97B755F3C14C`
-`fromAmount:100000000000`
-`slippage:0.05`
-`order:FASTEST`
-`isForQuote: true`  
+**Parameters:**    
+```
+fromChain:1
+toChain:1
+fromToken:"0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+toToken:"0xdAC17F958D2ee523a2206206994597C13D831ec7"
+fromAddress:"0xc7a97DbB138807200dEBE2a7783C97B755F3C14C"
+toAddress:"0xc7a97DbB138807200dEBE2a7783C97B755F3C14C"
+fromAmount:"100000000000"
+slippage:"0.05"
+order:"FASTEST"
+isForQuote:"true"
+```  
 **Response:**  
-`{
+```{
     "type": "lifi",
     "id": "0108d5ae-7623-4699-8e2f-dc71c509bee3",
     "tool": "0x",
@@ -164,4 +166,4 @@ The Get Quote API is designed to fetch the best route against a given request. I
         "from": "0xc7a97DbB138807200dEBE2a7783C97B755F3C14C",
         "chainId": 1
     }
-}`
+}```
