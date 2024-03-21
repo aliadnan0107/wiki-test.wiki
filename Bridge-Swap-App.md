@@ -1415,4 +1415,349 @@ fromTokenSymbol:"USDC"
     ],
     "status": 200
 }
+``` 
+
+# Supported Chains  
+The Supported Chains Module facilitates the functionality related to supported blockchain networks within our application. It provides a centralized mechanism for fetching and storing information about the chains that our application supports. This module integrates with various providers to gather data about supported chains and maintains a curated list within our system. 
+
+## Chain Listing API
+The Chain Listing API is a component of our application that facilitates the retrieval of a list of supported blockchain networks. It exposes endpoints that allow clients to query and retrieve information about the chains supported by our platform.
+### API Details:  
+**Type:** GET  
+**Path:** /chains  
+**Parameters:**    
+``` 
+search:"arb"
+isForSwing:"false"
+type:"EVM"
+```  
+**Response:**  
+```  
+{
+    "chains": [
+        {
+            "id": 1,
+            "key": "eth",
+            "coin": "ETH",
+            "name": "Ethereum",
+            "logoURI": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/chains/ethereum.svg",
+            "mainnet": true,
+            "metamask": {
+                "chainId": "0x1",
+                "rpcUrls": [
+                    "https://mainnet.infura.io/v3/9aa3d95b3bc440fa88ea12eaa4456161"
+                ],
+                "chainName": "Ethereum Mainnet",
+                "nativeCurrency": {
+                    "name": "ETH",
+                    "symbol": "ETH",
+                    "decimals": 18
+                },
+                "blockExplorerUrls": [
+                    "https://etherscan.io/"
+                ]
+            },
+            "chainType": "EVM",
+            "nativeToken": {
+                "name": "ETH",
+                "symbol": "ETH",
+                "address": "0x0000000000000000000000000000000000000000",
+                "chainId": 1,
+                "coinKey": "ETH",
+                "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png",
+                "decimals": 18,
+                "priceUSD": "3353.85"
+            },
+            "tokenlistUrl": "https://gateway.ipfs.io/ipns/tokens.uniswap.org",
+            "multicallAddress": "0xcA11bde05977b3631167028862bE2a173976CA11",
+            "customLogo": {
+                "key": "1.svg",
+                "url": "https://chain-logos.s3.eu-west-1.wasabisys.com/1.svg?AWSAccessKeyId=IO2HV2W9DHA61ZW57DCS&Expires=1711429396&Signature=qgYQ7PAzTfjChtQkyJjHPS1ZroI%3D&response-content-disposition=inline&response-content-type=image%2Fsvg%2Bxml",
+                "color": "#000000",
+                "mimeType": "image/svg+xml"
+            }
+        },
+        {
+            "id": 137,
+            "key": "pol",
+            "coin": "MATIC",
+            "name": "Polygon",
+            "logoURI": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/chains/polygon.svg",
+            "mainnet": true,
+            "metamask": {
+                "chainId": "0x89",
+                "rpcUrls": [
+                    "https://polygon-rpc.com/",
+                    "https://rpc-mainnet.maticvigil.com/"
+                ],
+                "chainName": "Matic(Polygon) Mainnet",
+                "nativeCurrency": {
+                    "name": "MATIC",
+                    "symbol": "MATIC",
+                    "decimals": 18
+                },
+                "blockExplorerUrls": [
+                    "https://polygonscan.com/",
+                    "https://explorer-mainnet.maticvigil.com/"
+                ]
+            },
+            "chainType": "EVM",
+            "faucetUrls": [
+                "https://stakely.io/faucet/polygon-matic"
+            ],
+            "nativeToken": {
+                "name": "MATIC",
+                "symbol": "MATIC",
+                "address": "0x0000000000000000000000000000000000000000",
+                "chainId": 137,
+                "coinKey": "MATIC",
+                "logoURI": "https://static.debank.com/image/matic_token/logo_url/matic/6f5a6b6f0732a7a235131bd7804d357c.png",
+                "decimals": 18,
+                "priceUSD": "0.966457"
+            },
+            "tokenlistUrl": "https://unpkg.com/quickswap-default-token-list@1.0.71/build/quickswap-default.tokenlist.json",
+            "multicallAddress": "0xcA11bde05977b3631167028862bE2a173976CA11",
+            "customLogo": {
+                "key": "137.svg",
+                "url": "https://chain-logos.s3.eu-west-1.wasabisys.com/137.svg?AWSAccessKeyId=IO2HV2W9DHA61ZW57DCS&Expires=1711530702&Signature=2QVFIJNgiRIPbCoOSgYnYfkSFF8%3D&response-content-disposition=inline&response-content-type=image%2Fsvg%2Bxml",
+                "color": "#7342dc",
+                "mimeType": "image/svg+xml"
+            }
+        },
+        {
+            "id": 5,
+            "key": "gor",
+            "coin": "ETH",
+            "name": "Goerli",
+            "logoURI": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/chains/ethereum_goerli.png",
+            "mainnet": false,
+            "metamask": {
+                "chainId": "0x5",
+                "rpcUrls": [
+                    "https://rpc.ankr.com/eth_goerli"
+                ],
+                "chainName": "Ethereum Testnet Görli",
+                "nativeCurrency": {
+                    "name": "ETH",
+                    "symbol": "ETH",
+                    "decimals": 18
+                },
+                "blockExplorerUrls": [
+                    "https://goerli.etherscan.io/"
+                ]
+            },
+            "chainType": "EVM",
+            "faucetUrls": [
+                "https://goerli-faucet.slock.it/"
+            ],
+            "nativeToken": {
+                "name": "ETH",
+                "symbol": "ETH",
+                "address": "0x0000000000000000000000000000000000000000",
+                "chainId": 5,
+                "coinKey": "ETH",
+                "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png",
+                "decimals": 18,
+                "priceUSD": "1.000000000000000000"
+            },
+            "tokenlistUrl": "https://raw.githubusercontent.com/compound-finance/token-list/master/compound.tokenlist.json",
+            "multicallAddress": "0xcA11bde05977b3631167028862bE2a173976CA11",
+            "customLogo": null
+        }
+]
+}
+``` 
+
+# Supported Tokens  
+The Supported Tokens Module is a component of our application responsible for managing and providing information about the tokens supported by our platform. It interacts with various token providers to fetch and store data about supported tokens in our system. 
+
+## Token Listing API 
+The Token Listing API is a component of our application responsible for providing a list of supported tokens to clients. It enables users and applications to query the system for information about available tokens.
+### API Details:  
+**Type:** GET  
+**Path:** /tokens  
+**Parameters:**    
+``` 
+chains:"1"
+isWhiteListed:"false"
+walletAddress:"0x9B7559aa169972Dc81eefb647C9470deC97F8b76"
+isForSwing:"false"
+search:"arb"
+```  
+**Response:**  
+```  
+{
+    "tokens": {
+        "1": [
+            {
+                "id": 240,
+                "chainId": "1",
+                "name": "ETH",
+                "address": "0x0000000000000000000000000000000000000000",
+                "symbol": "ETH",
+                "decimals": 18,
+                "coinKey": "ETH",
+                "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png",
+                "customLogo": {
+                    "key": "1-0x0000000000000000000000000000000000000000.svg",
+                    "url": "https://token-logos.s3.eu-west-1.wasabisys.com/1-0x0000000000000000000000000000000000000000.svg?AWSAccessKeyId=IO2HV2W9DHA61ZW57DCS&Expires=1711430389&Signature=1g7EsuMjr3U9s995gOCZtR%2BbXsY%3D&response-content-disposition=inline&response-content-type=image%2Fsvg%2Bxml",
+                    "color": "#000000",
+                    "mimeType": "image/svg+xml"
+                },
+                "logoExpiredAt": 1711343989410,
+                "priceUSD": "3353.85",
+                "isWhiteListed": true,
+                "priority": 1,
+                "createdAt": "2024-02-19T14:58:05.291Z",
+                "updatedAt": "2024-03-19T05:19:49.411Z",
+                "deletedAt": null
+            },
+            {
+                "id": 243,
+                "chainId": "1",
+                "name": "DAI Stablecoin",
+                "address": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+                "symbol": "DAI",
+                "decimals": 18,
+                "coinKey": "DAI",
+                "logoURI": "https://raw.githubusercontent.com/trustwallet/assets/master/blockchains/ethereum/assets/0x6B175474E89094C44Da98b954EedeAC495271d0F/logo.png",
+                "customLogo": {
+                    "key": "1-0x6B175474E89094C44Da98b954EedeAC495271d0F.svg",
+                    "url": "https://token-logos.s3.eu-west-1.wasabisys.com/1-0x6B175474E89094C44Da98b954EedeAC495271d0F.svg?AWSAccessKeyId=IO2HV2W9DHA61ZW57DCS&Expires=1711430570&Signature=mDFgviaIdQ4mUINAlnNYm8cXTdg%3D&response-content-disposition=inline&response-content-type=image%2Fsvg%2Bxml",
+                    "color": "#F5AC37",
+                    "mimeType": "image/svg+xml"
+                },
+                "logoExpiredAt": 1711344170605,
+                "priceUSD": "0.99985",
+                "isWhiteListed": true,
+                "priority": 2,
+                "createdAt": "2024-02-14T12:02:52.997Z",
+                "updatedAt": "2024-03-19T05:22:50.605Z",
+                "deletedAt": null
+            }
+]
+}
+``` 
+## Get Token Price API
+The Get Token Price API is a component of our application responsible for fetching the price of tokens in USD based on a list of token symbols. It enables users and applications to obtain real-time pricing data for supported tokens.
+### API Details:  
+**Type:** GET  
+**Path:** /token/price  
+**Parameters:**    
+``` 
+symbols:"bnb,usdt,eth"
+```  
+**Response:**  
+```  
+{
+    "BNB": {
+        "USD": 553.53
+    },
+    "USDT": {
+        "USD": 1
+    },
+    "ETH": {
+        "USD": 3574.24
+    }
+}
+``` 
+
+# Supported Tools  
+The Supported Tools Module is a crucial component of our application responsible for managing and providing support for various tools such as bridges and exchanges. These tools facilitate interoperability, liquidity provision, and seamless asset transfers across different blockchain networks. The module fetches data from different providers and maintains a comprehensive list of supported tools within our application. 
+
+## Bridge Listing API
+The Bridge Listing API is a crucial component of our application responsible for providing access to the list of supported bridges. Bridges facilitate cross-chain interoperability and asset transfers between different blockchain networks, enabling users to seamlessly exchange digital assets across various ecosystems. The API allows developers and users to retrieve information about supported bridges programmatically.
+### API Details:  
+**Type:** GET  
+**Path:** /bridges  
+**Parameters:**    
+``` 
+fromChainId:"1"
+toChainId:"137"
+key:"hop"
+name:"Hop"
+pageNumber:"0"
+pageSize:"10"
+```  
+**Response:**  
+```  
+{
+    "message": "bridges",
+    "data": {
+        "bridges": [
+            {
+                "id": 307497,
+                "key": "cbridge",
+                "name": "Celer cBridge",
+                "logoUri": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/bridges/cbridge.svg",
+                "fromChainId": "8453",
+                "toChainId": "324",
+                "createdAt": "2024-03-16T06:00:00.335Z",
+                "updatedAt": "2024-03-16T06:00:00.335Z"
+            },
+            {
+                "id": 307493,
+                "key": "cbridge",
+                "name": "Celer cBridge",
+                "logoUri": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/bridges/cbridge.svg",
+                "fromChainId": "8453",
+                "toChainId": "43114",
+                "createdAt": "2024-03-16T06:00:00.335Z",
+                "updatedAt": "2024-03-16T06:00:00.335Z"
+            },
+            {
+                "id": 307492,
+                "key": "cbridge",
+                "name": "Celer cBridge",
+                "logoUri": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/bridges/cbridge.svg",
+                "fromChainId": "8453",
+                "toChainId": "56",
+                "createdAt": "2024-03-16T06:00:00.335Z",
+                "updatedAt": "2024-03-16T06:00:00.335Z"
+            }
+        ]
+    },
+    "status": 200
+}
+``` 
+## Exchange Listing API
+The Exchange Listing API serves as a vital component of our application, providing access to the list of supported exchanges. Exchanges play a crucial role in facilitating the trading of digital assets, allowing users to buy, sell, and trade cryptocurrencies and tokens. This API enables developers and users to programmatically retrieve information about supported exchanges.
+### API Details:  
+**Type:** GET  
+**Path:** /exchanges  
+**Parameters:**    
+``` 
+chainId:"1"
+name:"sushiswap"
+pageNumber:"0"
+pageSize:"10"
+```  
+**Response:**  
+```  
+{
+    "message": "exchanges",
+    "data": {
+        "exchanges": [
+            {
+                "id": 56,
+                "key": "0x",
+                "name": "0x",
+                "logoUri": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/exchanges/zerox.png",
+                "chainId": "10",
+                "createdAt": "2024-03-07T17:30:00.278Z",
+                "updatedAt": "2024-03-07T17:30:00.278Z"
+            },
+            {
+                "id": 18,
+                "key": "propeller",
+                "name": "PropellerSwap (Solver)",
+                "logoUri": "https://raw.githubusercontent.com/lifinance/types/main/src/assets/icons/exchanges/propeller.png",
+                "chainId": "1",
+                "createdAt": "2024-03-07T17:30:00.268Z",
+                "updatedAt": "2024-03-07T17:30:00.268Z"
+            }
+        ]
+    },
+    "status": 200
+}
 ```
