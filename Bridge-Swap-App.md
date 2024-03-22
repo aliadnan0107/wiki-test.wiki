@@ -1,8 +1,10 @@
 # Bridge Swap  
 The Bridge Swap module facilitates the retrieval of swapping and bridging routes from multiple providers based on input tokens and chains. It serves as a centralized component within our project, streamlining the process of interacting with different providers for seamless token swaps and bridges.
 ## Get Quote API
-The Get Quote API is designed to fetch the best route against a given request. It provides essential functionality for obtaining accurate quotes related to token swaps within the Bridge Swap module.
-### API Details:  
+The Get Quote API is designed to fetch the best route against a given request. It provides essential functionality for obtaining accurate quotes related to token swaps within the Bridge Swap module. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /quote  
 **Parameters:**    
@@ -263,8 +265,10 @@ isForQuote:false
 ```  
 
 ## Get Transaction Request API
-The Get Transaction Request API is used to retrieve transaction details for a selected route obtained from the Get Quote API. This API allows users to obtain specific transaction information for a chosen route before proceeding with the transaction.
-### API Details:  
+The Get Transaction Request API is used to retrieve transaction details for a selected route obtained from the Get Quote API. This API allows users to obtain specific transaction information for a chosen route before proceeding with the transaction. 
+
+**API Details:** 
+
 **Type:** POST  
 **Path:** /advanced/stepTransaction  
 **Parameters:**    
@@ -528,8 +532,10 @@ The Get Transaction Request API is used to retrieve transaction details for a se
 ```  
 
 ## Get Gas Price List API
-The Get Gas Price List API provides a list of gas prices for supported chains. It allows users to fetch current gas prices for different blockchain networks to optimize transaction fees when interacting with these chains.
-### API Details:  
+The Get Gas Price List API provides a list of gas prices for supported chains. It allows users to fetch current gas prices for different blockchain networks to optimize transaction fees when interacting with these chains. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /gas/prices  
 **Parameters:**    
@@ -674,8 +680,10 @@ The Get Gas Price List API provides a list of gas prices for supported chains. I
 ```  
 
 ## Get Wallet Balance API
-The Get Wallet Balance API is used to fetch the assets held by a wallet address on a specific blockchain network. It provides information about the token balances associated with the provided wallet address.
-### API Details:  
+The Get Wallet Balance API is used to fetch the assets held by a wallet address on a specific blockchain network. It provides information about the token balances associated with the provided wallet address. 
+
+**API Details:** 
+
 **Type:** POST  
 **Path:** /advanced/stepTransaction  
 **Parameters:**   
@@ -839,8 +847,10 @@ walletAddress:"0xfD45742D17Eef5Fa754364253807989C675b6e17"
 }
 ``` 
 ## Get Profile API
-The Get Profile API is used to retrieve the profile information associated with a user's wallet. It provides details about the total worth of the wallet in USD across all supported blockchain networks, as well as the net worth of the wallet on each individual chain, along with a list of tokens held.
-### API Details:  
+The Get Profile API is used to retrieve the profile information associated with a user's wallet. It provides details about the total worth of the wallet in USD across all supported blockchain networks, as well as the net worth of the wallet on each individual chain, along with a list of tokens held. 
+
+**API Details:** 
+ 
 **Type:** GET  
 **Path:** /profile  
 **Parameters:**    
@@ -1117,8 +1127,10 @@ walletAddress:"0xfD45742D17Eef5Fa754364253807989C675b6e17"
 }
 ``` 
 ## Get Gas Suggestion API
-The Get Gas Suggestion API is used to fetch the suggested gas price for a transfer operation, based on the selected chain and token to transfer.
-### API Details:  
+The Get Gas Suggestion API is used to fetch the suggested gas price for a transfer operation, based on the selected chain and token to transfer. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /gas/suggestion  
 **Parameters:**    
@@ -1279,8 +1291,10 @@ toChain:"137"
 }
 ``` 
 ## Add Transaction API
-The Add Transaction API is used to store transaction information executed through Ponder, enabling the maintenance of transaction history.
-### API Details:  
+The Add Transaction API is used to store transaction information executed through Ponder, enabling the maintenance of transaction history. 
+
+**API Details:** 
+
 **Type:** POST  
 **Path:** /add/tx  
 **Parameters:**    
@@ -1421,8 +1435,10 @@ fromTokenSymbol:"USDC"
 The Supported Chains Module facilitates the functionality related to supported blockchain networks within our application. It provides a centralized mechanism for fetching and storing information about the chains that our application supports. This module integrates with various providers to gather data about supported chains and maintains a curated list within our system. 
 
 ## Chain Listing API
-The Chain Listing API is a component of our application that facilitates the retrieval of a list of supported blockchain networks. It exposes endpoints that allow clients to query and retrieve information about the chains supported by our platform.
-### API Details:  
+The Chain Listing API is a component of our application that facilitates the retrieval of a list of supported blockchain networks. It exposes endpoints that allow clients to query and retrieve information about the chains supported by our platform. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /chains  
 **Parameters:**    
@@ -1572,8 +1588,10 @@ type:"EVM"
 The Supported Tokens Module is a component of our application responsible for managing and providing information about the tokens supported by our platform. It interacts with various token providers to fetch and store data about supported tokens in our system. 
 
 ## Token Listing API 
-The Token Listing API is a component of our application responsible for providing a list of supported tokens to clients. It enables users and applications to query the system for information about available tokens.
-### API Details:  
+The Token Listing API is a component of our application responsible for providing a list of supported tokens to clients. It enables users and applications to query the system for information about available tokens. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /tokens  
 **Parameters:**    
@@ -1639,8 +1657,10 @@ search:"arb"
 }
 ``` 
 ## Get Token Price API
-The Get Token Price API is a component of our application responsible for fetching the price of tokens in USD based on a list of token symbols. It enables users and applications to obtain real-time pricing data for supported tokens.
-### API Details:  
+The Get Token Price API is a component of our application responsible for fetching the price of tokens in USD based on a list of token symbols. It enables users and applications to obtain real-time pricing data for supported tokens. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /token/price  
 **Parameters:**    
@@ -1666,8 +1686,10 @@ symbols:"bnb,usdt,eth"
 The Supported Tools Module is a crucial component of our application responsible for managing and providing support for various tools such as bridges and exchanges. These tools facilitate interoperability, liquidity provision, and seamless asset transfers across different blockchain networks. The module fetches data from different providers and maintains a comprehensive list of supported tools within our application. 
 
 ## Bridge Listing API
-The Bridge Listing API is a crucial component of our application responsible for providing access to the list of supported bridges. Bridges facilitate cross-chain interoperability and asset transfers between different blockchain networks, enabling users to seamlessly exchange digital assets across various ecosystems. The API allows developers and users to retrieve information about supported bridges programmatically.
-### API Details:  
+The Bridge Listing API is a crucial component of our application responsible for providing access to the list of supported bridges. Bridges facilitate cross-chain interoperability and asset transfers between different blockchain networks, enabling users to seamlessly exchange digital assets across various ecosystems. The API allows developers and users to retrieve information about supported bridges programmatically. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /bridges  
 **Parameters:**    
@@ -1721,8 +1743,10 @@ pageSize:"10"
 }
 ``` 
 ## Exchange Listing API
-The Exchange Listing API serves as a vital component of our application, providing access to the list of supported exchanges. Exchanges play a crucial role in facilitating the trading of digital assets, allowing users to buy, sell, and trade cryptocurrencies and tokens. This API enables developers and users to programmatically retrieve information about supported exchanges.
-### API Details:  
+The Exchange Listing API serves as a vital component of our application, providing access to the list of supported exchanges. Exchanges play a crucial role in facilitating the trading of digital assets, allowing users to buy, sell, and trade cryptocurrencies and tokens. This API enables developers and users to programmatically retrieve information about supported exchanges. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /exchanges  
 **Parameters:**    
