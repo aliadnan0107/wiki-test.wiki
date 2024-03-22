@@ -1198,8 +1198,10 @@ fromToken:"USDT"
 }
 ``` 
 ## Check Transaction Status API
-The Check Transaction Status API is used to retrieve the status of a transaction based on its transaction hash.
-### API Details:  
+The Check Transaction Status API is used to retrieve the status of a transaction based on its transaction hash. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /status  
 **Parameters:**    
@@ -1312,8 +1314,10 @@ toChainId:"100"
 }
 ``` 
 ## Transaction Listing API
-The Transaction Listing API is used to retrieve a list of transactions that have been added to the database for history maintenance purposes.
-### API Details:  
+The Transaction Listing API is used to retrieve a list of transactions that have been added to the database for history maintenance purposes. 
+
+**API Details:** 
+
 **Type:** GET  
 **Path:** /tx  
 **Parameters:**    
